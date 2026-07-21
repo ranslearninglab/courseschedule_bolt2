@@ -205,6 +205,7 @@ function renderOutline() {
     <button class="outline-node ${i === activeSection ? 'is-active' : ''}" data-index="${i}" aria-pressed="${i === activeSection}">
       <span class="outline-node-icon">${icons[s.icon]}</span>
       <span class="outline-node-label">${escapeHtml(s.title)}</span>
+      <span class="outline-node-modules">${escapeHtml(s.modules)}</span>
     </button>`,
     )
     .join('');
